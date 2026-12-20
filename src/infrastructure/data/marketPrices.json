@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-20",
   "sources": [
     {
       "id": "zonaprop-caba",
@@ -16,10 +16,10 @@
       "id": "zonaprop-cba",
       "city": "Córdoba",
       "label": "Zonaprop Index Córdoba",
-      "period": "2026-03",
-      "url": "https://www.zonaprop.com.ar/blog/wp-content/uploads/2026/04/INDEX_CBA_REPORTE_2026-03.pdf",
+      "period": "2026-11",
+      "url": "https://www.zonaprop.com.ar/blog/wp-content/uploads/2026/12/INDEX_CBA_REPORTE_2026-11.pdf",
       "prices": {
-        "two_rooms": 619061
+        "two_rooms": 662471
       }
     },
     {
